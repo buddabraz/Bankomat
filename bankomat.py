@@ -13,14 +13,14 @@ if key == pin:
     course = 75000
 while balance < 75000:
     print("Недостаточно средств")
-    print("Ваш баланс: ", balance)
+    print("Ваш баланс: ", balance, "рублей")
     print("Стоимость курса: ", course)
-    print("Не хватает: ", course - balance)
+    print("Не хватает: ", course - balance, "рублей")
     balance = int(input("Внесите депозит: "))
     #Процедура покупки курса
 if balance >= course:
     balance -= course
     print("Курс куплен.")
-    print("Ваш баланс: ", balance)
+    print("Ваш баланс: ", balance, "рублей")
 
 print("Хорошего дня")
